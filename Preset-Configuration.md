@@ -82,4 +82,4 @@ Preset Example
 
 - **Description**: The format of the links that are generated. It should make the process of sharing links easier.
 - **Example**: `"link-format": "[URL='{file_url}']{site_name}[/URL]"`
-- **Available**: `status, file_name, file_url, site`
+- **Available**: `status, file_name, file_url, site, date_and_time`
